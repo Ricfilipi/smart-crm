@@ -1,0 +1,10 @@
+{
+  "name": "smart-crm-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CRM portfolio application with SQLite persistence and opt-in AI assistant",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node server.js", "test": "node --test test/*.test.js", "check": "node --check server.js && node --check src/crm.js && node --check src/assistant.js && node --check public/app.js" },
+  "license": "MIT"
+}
