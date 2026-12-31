@@ -2,6 +2,12 @@
 
 # ✦ Smart CRM Studio
 
+<!-- real-dashboard-screenshot:start -->
+![Smart CRM Studio — funil de vendas](docs/dashboard.png)
+
+Interface real — dados fictícios de demonstração, capturados da aplicação em execução.
+<!-- real-dashboard-screenshot:end -->
+
 **CRM comercial inteligente • Full-stack portfolio project**
 
 ![Node.js 24+](https://img.shields.io/badge/Node.js-24%2B-339933?logo=nodedotjs&logoColor=white)
