@@ -15,7 +15,7 @@ Interface real — dados fictícios de demonstração, capturados da aplicação
 ![License MIT](https://img.shields.io/badge/license-MIT-5756db)
 ![Tests](https://img.shields.io/badge/tested-7%20integration%20tests-159873)
 
-[Português](#português) · [English](#english)
+[▶ Demo online / Live demo](https://ricfilipi.github.io/smart-crm/) · [Português](#português) · [English](#english)
 
 </div>
 
@@ -25,7 +25,11 @@ Interface real — dados fictícios de demonstração, capturados da aplicação
 
 **Smart CRM Studio** demonstra uma solução comercial de ponta a ponta: organização de contatos, gerenciamento de oportunidades, tarefas, histórico de relacionamento e recomendações de próxima ação assistidas por regras ou por inteligência artificial externa opcional.
 
-É um projeto independente de portfólio, com dados fictícios, feito para rodar localmente. Não é um sistema de produção hospedado e não envia mensagens nem executa ações em nome de clientes.
+É um projeto independente de portfólio com dados fictícios; o servidor completo roda localmente e não envia mensagens nem executa ações em nome de clientes.
+
+### Demonstração online
+
+Abra **[a demo interativa](https://ricfilipi.github.io/smart-crm/)** no navegador. A versão pública oferece funil, contatos, tarefas, interações e o assistente de regras locais. As alterações ficam apenas no armazenamento local do visitante (`localStorage`), sem banco compartilhado. Não há chamadas à IA externa, credenciais ou backend na demo; não insira dados pessoais reais. Execute o projeto localmente para usar SQLite e configurar a integração de IA opcional. A demo é servida por GitHub Pages a partir de `docs/`.
 
 ### Funcionalidades
 
@@ -100,13 +104,13 @@ npm run check
 npm test
 ```
 
-O conjunto automatizado cobre CRUD, validações, integridade referencial, persistência, prévia sem identificação, ausência de chamada externa sem autorização, integração externa simulada, stale preview, bloqueio de reuso concorrente do token de consentimento, fallback e o ponto de entrada HTTP.
+O conjunto automatizado inclui testes do adaptador da demo online (CRUD, persistência e bloqueio de IA externa) e cobre CRUD, validações, integridade referencial, persistência, prévia sem identificação, ausência de chamada externa sem autorização, integração externa simulada, stale preview, bloqueio de reuso concorrente do token de consentimento, fallback e o ponto de entrada HTTP.
 
 Um teste de navegador opcional está em `test/smoke.browser.cjs` (requer Playwright e Chromium local; veja [docs/TESTING.md](docs/TESTING.md)). Ele testa navegação, pesquisa, formulários, troca de etapas, fluxo do assistente, persistência, viewport mobile e screenshots.
 
 ### Limitações e próximos passos
 
-- Demonstração local e de usuário único, sem autenticação ou autorização multiusuário. **Não expor à internet nem usar com dados pessoais reais.**
+- Demonstração de usuário único, sem autenticação ou autorização multiusuário. **Não expor à internet nem usar com dados pessoais reais.**
 - Interações são registradas manualmente; não há integração com e-mail, WhatsApp ou envio de campanhas.
 - Não possui importação em massa, multiempresa, histórico de auditoria ou backups automáticos.
 - IA externa requer configuração no servidor, acesso à API e revisão humana; não substitui decisões de negócio.
@@ -122,7 +126,9 @@ MIT. Consulte [LICENSE](LICENSE).
 
 **Smart CRM Studio** is an independently developed portfolio application showcasing a complete local CRM workflow: contacts, pipeline management, tasks, interaction history and next-step recommendations with a transparent rule-based assistant and optional real generative AI.
 
-**Run:** Node.js 24+, then `npm start`. Open **http://127.0.0.1:3002**. No runtime dependencies or npm install required. Demo records are fictional, created once, and stored in the local SQLite database under `data/`.
+**[Open the interactive live demo](https://ricfilipi.github.io/smart-crm/)**. This browser-only version stores fictional demo records locally in the visitor's browser and supports the pipeline, contacts, tasks, interactions, and the rule-based assistant. It does not use a server, shared database or external AI. Do not enter real personal data. Run the server below for SQLite and optional AI.
+
+**Run locally:** Node.js 24+, then `npm start`. Open **http://127.0.0.1:3002**. No runtime dependencies or npm install required. Demo records are fictional, created once, and stored in the local SQLite database under `data/`.
 
 ### Features
 
@@ -140,6 +146,6 @@ Copy `.env.example` to `.env`, set your own `OPENAI_API_KEY` and a supported `OP
 
 Node's native HTTP and SQLite APIs, modern browser ES modules, HTML/CSS. Server-side validation and SQL parameters; known static assets only; CSP, loopback Host allowlist and origin checks. Run `npm run check` and `npm test`. The integration suite verifies CRUD, relational integrity, persistence, server entry point and AI consent/fallback using a mocked provider. Optional browser smoke test documented in [docs/TESTING.md](docs/TESTING.md).
 
-**Not production-ready:** single-user local demo without accounts or role-based access, no live messaging integrations, no production hosting or backup automation. Do not use real personal data or publicly expose the server without access-control and security improvements. External AI is not live-tested; its request/response path is covered by mocks.
+**Not production-ready:** single-user local demo without accounts or role-based access, no live messaging integrations, no production backend hosting or backup automation. Do not use real personal data or publicly expose the server without access-control and security improvements. External AI is not live-tested; its request/response path is covered by mocks.
 
 Licensed under MIT.

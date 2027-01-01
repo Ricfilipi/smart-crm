@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Smart CRM Studio — CRM de portfólio com gestão de contatos, vendas e assistência inteligente.">
+<title>Smart CRM Studio · Gestão comercial</title><link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#pipeline"><img src="./favicon.svg" alt=""><span><b>smart<span class="brand-accent">crm.</span></b><small>STUDIO</small></span></a>
+    <div class="workspace"><span class="avatar">D</span><div><b>Demo workspace</b><small>Demo online · Só dados fictícios</small></div></div>
+    <p class="nav-title">ESPAÇO DE TRABALHO</p>
+    <nav aria-label="Navegação principal">
+      <button class="nav active" data-nav="pipeline"><span>▦</span> Funil de vendas</button>
+      <button class="nav" data-nav="contacts"><span>◎</span> Contatos</button>
+      <button class="nav" data-nav="tasks"><span>☑</span> Tarefas <i id="task-count"></i></button>
+      <button class="nav" data-nav="interactions"><span>◷</span> Interações</button>
+    </nav>
+    <p class="nav-title">INTELIGÊNCIA</p>
+    <nav><button class="nav" data-nav="assistant"><span>✦</span> Assistente IA <i class="new">AI</i></button></nav>
+    <div class="side-bottom"><div class="hint"><span>✦</span><b>Inteligência comercial</b><p>Receba sugestões de próximos passos e rascunhos de follow-up.</p><button data-nav="assistant">Explorar assistente →</button></div><small>Dados salvos neste navegador. Não insira dados pessoais reais. <a href="https://github.com/Ricfilipi/smart-crm">Código-fonte</a></small></div>
+  </aside>
+  <main>
+    <header class="topbar"><div><span class="crumb">Workspace</span><span class="slash">/</span><b id="breadcrumb">Funil de vendas</b></div><div class="top-right"><span class="status-dot"></span><span class="saved" id="server-status">Conectando…</span><span class="top-avatar">FA</span></div></header>
+    <section class="content" id="view" aria-live="polite"><p>Carregando workspace…</p></section>
+  </main>
+</div>
+<dialog id="modal" aria-labelledby="modal-title"><div class="modal-shell"><div class="modal-head"><div><p class="eyebrow">SMART CRM STUDIO</p><h2 id="modal-title"></h2></div><button class="close" type="button" id="modal-close" aria-label="Fechar">×</button></div><form id="record-form"><div id="modal-body"></div><p class="form-error" id="form-error" role="alert"></p><div class="modal-foot"><button type="button" class="secondary" id="cancel-modal">Cancelar</button><button type="submit" class="primary">Salvar</button></div></form></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./app.js"></script>
+</body></html>
