@@ -2,6 +2,8 @@
 
 # ✦ Smart CRM Studio
 
+[![Abrir a demo online](https://img.shields.io/badge/%E2%96%B6%20Abrir%20a%20demo%20online-clique%20aqui-2ea44f?style=for-the-badge)](https://ricfilipi.github.io/smart-crm/)
+
 <!-- real-dashboard-screenshot:start -->
 ![Smart CRM Studio — funil de vendas](docs/dashboard.png)
 
@@ -128,7 +130,7 @@ MIT. Consulte [LICENSE](LICENSE).
 
 **[Open the interactive live demo](https://ricfilipi.github.io/smart-crm/)**. This browser-only version stores fictional demo records locally in the visitor's browser and supports the pipeline, contacts, tasks, interactions, and the rule-based assistant. It does not use a server, shared database or external AI. Do not enter real personal data. Run the server below for SQLite and optional AI.
 
-**Run locally:** Node.js 24+, then `npm start`. Open **http://127.0.0.1:3002**. No runtime dependencies or npm install required. Demo records are fictional, created once, and stored in the local SQLite database under `data/`.
+**Run locally:** Node.js 24+, then `npm start`. Open `http://127.0.0.1:3002`. No runtime dependencies or npm install required. Demo records are fictional, created once, and stored in the local SQLite database under `data/`.
 
 ### Features
 
